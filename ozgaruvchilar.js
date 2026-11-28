@@ -520,3 +520,9 @@ console.log('28 noyabr hissa')
 for (i = 0; i < 10; i++) {
     console.log(i)
 }
+
+const names = ['Shanur', 'Dessan', 'Arslan']
+
+for (i = 0; i < names.length; i++) {
+    console.log(names[i])
+}
