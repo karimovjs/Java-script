@@ -517,14 +517,21 @@ console.log('28 noyabr hissa')
 // let age = har1 + izi;
 // alert(age)
 
-for (i = 0; i < 10; i++) {
+// for (i = 0; i < 10; i++) {
+//     console.log(i)
+// }
+
+// const names = ['Shanur', 'Dessan', 'Arslan']
+
+// for (i = 0; i < names.length; i++) {
+//     console.log(names[i])
+// }
+
+// console.log(5 ** 5)
+
+let i = 5;
+
+do {
     console.log(i)
-}
-
-const names = ['Shanur', 'Dessan', 'Arslan']
-
-for (i = 0; i < names.length; i++) {
-    console.log(names[i])
-}
-
-console.log(5 ** 5)
+    i++
+}while(i < 5)
