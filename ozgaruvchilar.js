@@ -540,4 +540,6 @@ if ( i > 5) {
     console.log('Javob togri')
 } else {
     console.log('javob no togri')
-}
+} 
+
+console.log('28 noyabr oxirgi xissa!')
