@@ -526,3 +526,5 @@ const names = ['Shanur', 'Dessan', 'Arslan']
 for (i = 0; i < names.length; i++) {
     console.log(names[i])
 }
+
+console.log(5 ** 5)
