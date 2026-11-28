@@ -511,8 +511,12 @@
 
 console.log('28 noyabr hissa')
 
-let ism = prompt('Ismingizni kiriting:')
-let har1 = ism.charAt().toUpperCase()
-let izi = ism.slice(1).toLowerCase()
-let age = har1 + izi;
-alert(age)
+// let ism = prompt('Ismingizni kiriting:')
+// let har1 = ism.charAt().toUpperCase()
+// let izi = ism.slice(1).toLowerCase()
+// let age = har1 + izi;
+// alert(age)
+
+for (i = 0; i < 10; i++) {
+    console.log(i)
+}
