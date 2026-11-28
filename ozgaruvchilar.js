@@ -529,9 +529,15 @@ console.log('28 noyabr hissa')
 
 // console.log(5 ** 5)
 
-let i = 5;
+// let i = 5;
 
-do {
-    console.log(i)
-    i++
-}while(i < 5)
+// do {
+//     console.log(i)
+//     i++
+// }while(i < 5)
+let i = 0;
+if ( i > 5) {
+    console.log('Javob togri')
+} else {
+    console.log('javob no togri')
+}
