@@ -477,7 +477,7 @@
 // 27 nchi noyabr
 
 // For Loop
-console.log('27 nchi noyabr birinchi hissa')
+// console.log('27 nchi noyabr birinchi hissa')
 
 // for (i = 0; i < 10; i++) {
 //     console.log(i) 
@@ -498,13 +498,21 @@ console.log('27 nchi noyabr birinchi hissa')
 // while (i < 10) {
 //     console.log(i)
 //     i++
-// };
+// // };
 
-let i = 0;
+// let i = 0;
 
-do {
-    console.log(i)
-    i++
-} while (i < 5)
+// do {
+//     console.log(i)
+//     i++
+// } while (i < 5)
 
-console.log('Oxirgi xissa')
+// console.log('Oxirgi xissa')
+
+console.log('28 noyabr hissa')
+
+let ism = prompt('Ismingizni kiriting:')
+let har1 = ism.charAt().toUpperCase()
+let izi = ism.slice(1).toLowerCase()
+let age = har1 + izi;
+alert(age)
