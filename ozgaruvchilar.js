@@ -568,9 +568,11 @@ console.log('29 november 1nchi xissa');
 // for (let i = 0; i < doslar.length; i++) {
 //     console.log(doslar[i])
 // }
- let i = 5;
-if ( i > 5) {
-    console.log('True')
-} else {
-    console.log('False')
-} 
+//  let i = 5;
+// if ( i > 5) {
+//     console.log('True')
+// } else {
+//     console.log('False')
+// } 
+
+console.log('29 oxirgi xissa')
