@@ -509,7 +509,7 @@
 
 // console.log('Oxirgi xissa')
 
-console.log('28 noyabr hissa')
+// console.log('28 noyabr hissa')
 
 // let ism = prompt('Ismingizni kiriting:')
 // let har1 = ism.charAt().toUpperCase()
@@ -535,11 +535,13 @@ console.log('28 noyabr hissa')
 //     console.log(i)
 //     i++
 // }while(i < 5)
-let i = 0;
-if ( i > 5) {
-    console.log('Javob togri')
-} else {
-    console.log('javob no togri')
-} 
+// let i = 0;
+// if ( i > 5) {
+//     console.log('Javob togri')
+// } else {
+//     console.log('javob no togri')
+// } 
 
-console.log('28 noyabr oxirgi xissa!')
+// console.log('28 noyabr oxirgi xissa!')
+
+console.log('29 november 1nchi xissa')
