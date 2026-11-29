@@ -546,6 +546,14 @@
 
 console.log('29 november 1nchi xissa')
 
-for (i = 0; i < 10; i++) {
-    console.log('shanur')
-}
+// for (i = 0; i < 10; i++) {
+//     console.log('shanur')
+// }
+
+let ism = prompt('Ismingiz')
+let har1 = ism.charAt().toUpperCase()
+let oxirgi = ism.slice(1).toLowerCase()
+let result = har1 + oxirgi
+alert(`Salom,${result}`)
+
+
