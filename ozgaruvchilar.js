@@ -563,8 +563,14 @@ console.log('29 november 1nchi xissa');
 //     i++;
 // } while(i < 6)
 
-let doslar = ['Shanur', 'Dessan']
+// let doslar = ['Shanur', 'Dessan']
 
-for (let i = 0; i < doslar.length; i++) {
-    console.log(doslar[i])
-}
+// for (let i = 0; i < doslar.length; i++) {
+//     console.log(doslar[i])
+// }
+ let i = 5;
+if ( i > 5) {
+    console.log('True')
+} else {
+    console.log('False')
+} 
