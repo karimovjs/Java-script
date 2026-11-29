@@ -544,16 +544,22 @@
 
 // console.log('28 noyabr oxirgi xissa!')
 
-console.log('29 november 1nchi xissa')
+console.log('29 november 1nchi xissa');
 
 // for (i = 0; i < 10; i++) {
 //     console.log('shanur')
 // }
 
-let ism = prompt('Ismingiz')
-let har1 = ism.charAt().toUpperCase()
-let oxirgi = ism.slice(1).toLowerCase()
-let result = har1 + oxirgi
-alert(`Salom,${result}`)
+// let ism = prompt('Ismingiz')
+// let har1 = ism.charAt().toUpperCase()
+// let oxirgi = ism.slice(1).toLowerCase()
+// let result = har1 + oxirgi
+// alert(`Salom,${result}`)
 
+let i = 5;
+
+do {
+    console.log(i);
+    i++;
+} while(i < 6)
 
