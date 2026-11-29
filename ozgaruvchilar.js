@@ -545,3 +545,7 @@
 // console.log('28 noyabr oxirgi xissa!')
 
 console.log('29 november 1nchi xissa')
+
+for (i = 0; i < 10; i++) {
+    console.log('shanur')
+}
