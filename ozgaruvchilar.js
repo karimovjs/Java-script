@@ -556,10 +556,15 @@ console.log('29 november 1nchi xissa');
 // let result = har1 + oxirgi
 // alert(`Salom,${result}`)
 
-let i = 5;
 
-do {
-    console.log(i);
-    i++;
-} while(i < 6)
 
+// do {
+//     console.log(i);
+//     i++;
+// } while(i < 6)
+
+let doslar = ['Shanur', 'Dessan']
+
+for (let i = 0; i < doslar.length; i++) {
+    console.log(doslar[i])
+}
