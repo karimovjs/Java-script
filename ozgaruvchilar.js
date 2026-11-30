@@ -595,7 +595,11 @@ console.log('30 noyabr birinchi xissa')
 
 let i = 5;
 
-do {
-    console.log(i)
-    i++;
-} while(i < 5)
+// do {
+//     console.log(i)
+//     i++;
+// } while(i < 5)
+
+let doslar = ['Shanur', 'Arslan', 'Yhlas']
+for (i = 0; i < doslar.length; i++)
+console.log(doslar[i])
