@@ -580,8 +580,15 @@
 
 console.log('30 noyabr birinchi xissa')
 
-let ism = prompt('Ismingiz:')
-let harf = ism.charAt().toUpperCase()
-let oxirgi = ism.slice(1).toLowerCase()
-let result = harf + oxirgi
-alert(`Salom,${result}`)
+// let ism = prompt('Ismingiz:')
+// let harf = ism.charAt().toUpperCase()
+// let oxirgi = ism.slice(1).toLowerCase()
+// let result = harf + oxirgi
+// alert(`Salom,${result}`)
+
+let i = 5;
+if (i < 10) {
+    console.log('True')
+} else {
+    console.log('False')
+}
