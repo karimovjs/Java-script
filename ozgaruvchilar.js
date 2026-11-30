@@ -604,11 +604,13 @@ console.log('30 noyabr birinchi xissa')
 // for (i = 0; i < doslar.length; i++)
 // console.log(doslar[i])
 
-function evenOrOddDec (number) {
-    if (number % 2 == 0) {
-        console.log(`${number} is even`)
-    } else {
-        console.log(`${number} is odd`)
-    }
-}
-evenOrOddDec(5)
+// function evenOrOddDec (number) {
+//     if (number % 2 == 0) {
+//         console.log(`${number} is even`)
+//     } else {
+//         console.log(`${number} is odd`)
+//     }
+// }
+// evenOrOddDec(5)
+
+console.log('30 noyabr oxirgi xissa')
