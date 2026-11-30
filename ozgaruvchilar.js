@@ -586,9 +586,16 @@ console.log('30 noyabr birinchi xissa')
 // let result = harf + oxirgi
 // alert(`Salom,${result}`)
 
+// let i = 5;
+// if (i < 10) {
+//     console.log('True')
+// } else {
+//     console.log('False')
+// }
+
 let i = 5;
-if (i < 10) {
-    console.log('True')
-} else {
-    console.log('False')
-}
+
+do {
+    console.log(i)
+    i++;
+} while(i < 5)
