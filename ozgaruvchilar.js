@@ -593,13 +593,22 @@ console.log('30 noyabr birinchi xissa')
 //     console.log('False')
 // }
 
-let i = 5;
+// let i = 5;
 
 // do {
 //     console.log(i)
 //     i++;
 // } while(i < 5)
 
-let doslar = ['Shanur', 'Arslan', 'Yhlas']
-for (i = 0; i < doslar.length; i++)
-console.log(doslar[i])
+// let doslar = ['Shanur', 'Arslan', 'Yhlas']
+// for (i = 0; i < doslar.length; i++)
+// console.log(doslar[i])
+
+function evenOrOddDec (number) {
+    if (number % 2 == 0) {
+        console.log(`${number} is even`)
+    } else {
+        console.log(`${number} is odd`)
+    }
+}
+evenOrOddDec(5)
