@@ -626,3 +626,13 @@
 // }
 
 console.log('1 dekabr yangi xissa')
+
+let parol = 'sh@nur.2026!'
+
+if (parol.length > 12) {
+    console.log('Parol juda uzun')
+} else if (parol.length > 8) {
+    console.log('Parol xawfsiz')
+} else {
+    console.log('Prol yaroqsiz')
+}
