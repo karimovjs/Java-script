@@ -638,4 +638,4 @@
 // }
 
 // console.log(5 ** 5)
-console.log('1 dekabr oxirgi xissa')
+console.log('1 dekabr oxirgi xissalar')
