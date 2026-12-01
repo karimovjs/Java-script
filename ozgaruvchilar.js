@@ -625,7 +625,7 @@
 //     console.log('parol qisqa')
 // }
 
-console.log('1 dekabr yangi xissa')
+// console.log('1 dekabr yangi xissa')
 
 // let parol = 'shnur.2026000!'
 
@@ -637,4 +637,5 @@ console.log('1 dekabr yangi xissa')
 //     console.log('Prol yaroqsiz')
 // }
 
-console.log(5 ** 5)
+// console.log(5 ** 5)
+console.log('1 dekabr oxirgi xissa')
