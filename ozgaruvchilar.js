@@ -629,10 +629,10 @@ console.log('1 dekabr yangi xissa')
 
 let parol = 'shnur.2026000!'
 
-if (parol.length > 12 && parol.includes('@')) {
-    console.log('Parol juda uzun')
-} else if (parol.length > 8 && parol.includes('@')) {
-    console.log('Parol xawfsiz')
-} else if (parol.length > 2 && parol.includes) {
-    console.log('Prol yaroqsiz')
-}
+// if (parol.length > 12 && parol.includes('@')) {
+//     console.log('Parol juda uzun')
+// } else if (parol.length > 8 && parol.includes('@')) {
+//     console.log('Parol xawfsiz')
+// } else if (parol.length > 2 && parol.includes) {
+//     console.log('Prol yaroqsiz')
+// }
