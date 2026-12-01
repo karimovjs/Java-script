@@ -616,11 +616,13 @@
 // console.log('30 noyabr oxirgi xissa')
 
 
-let parol = 'passw0000000'
-if (parol.length >= 12) {
-    console.log('parol uzun ')
-} else if (parol.length >= 8) {
-    console.log('parol xafsiz')
-} else {
-    console.log('parol qisqa')
-}
+// let parol = 'passw0000000'
+// if (parol.length >= 12) {
+//     console.log('parol uzun ')
+// } else if (parol.length >= 8) {
+//     console.log('parol xafsiz')
+// } else {
+//     console.log('parol qisqa')
+// }
+
+console.log('1 dekabr yangi xissa')
