@@ -658,7 +658,17 @@ console.log('2 dekabr birinchi xissa')
 // let result = harf + izi;
 // alert(`Salom, ${result}`)
 
-let doslar = ['SHanur', 'Dessan']
-for (let i = 0; i < doslar.length; i++) {
-    console.log(doslar[i])
+// let doslar = ['SHanur', 'Dessan']
+// for (let i = 0; i < doslar.length; i++) {
+//     console.log(doslar[i])
+// }
+
+function evenOrOddDec (number) {
+    if (number % 2 == 0 ) {
+        console.log(`${number} is even`)
+    } else {
+        console.log(`${number} is odd`)
+    }
 }
+
+evenOrOddDec(5)
