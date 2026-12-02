@@ -652,8 +652,13 @@ console.log('2 dekabr birinchi xissa')
 //     console.log('Parol yaroqsiz')
 // }
 
-let ism = prompt('Ismingiz:')
-let harf = ism.charAt().toUpperCase()
-let izi = ism.slice(1).toLowerCase()
-let result = harf + izi;
-alert(`Salom, ${result}`)
+// let ism = prompt('Ismingiz:')
+// let harf = ism.charAt().toUpperCase()
+// let izi = ism.slice(1).toLowerCase()
+// let result = harf + izi;
+// alert(`Salom, ${result}`)
+
+let doslar = ['SHanur', 'Dessan']
+for (let i = 0; i < doslar.length; i++) {
+    console.log(doslar[i])
+}
