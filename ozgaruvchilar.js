@@ -641,3 +641,13 @@
 // console.log('1 dekabr oxirgi xissalar')
 
 console.log('2 dekabr birinchi xissa')
+
+
+let parol = '12345678';
+if (parol.length >= 12 && parol.includes('!')) {
+    console.log('Parol juda uzun !')
+} else if (parol.length >= 8 && parol.includes('@')) {
+    console.log('Parol xawfsiz !')
+} else if (parol.length >= 2) {
+    console.log('Parol yaroqsiz')
+}
