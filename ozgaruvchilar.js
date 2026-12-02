@@ -673,9 +673,11 @@
 
 // evenOrOddDec(5)
 
-let ism = 'Shanur';
-let ish = 'Fullstack dasdurchiman'
-let age = 16;
+// let ism = 'Shanur';
+// let ish = 'Fullstack dasdurchiman'
+// let age = 16;
 
-let result = `Salom mening ismim ${ism} men ${ish} yoshim ${age} da !`
-console.log(result)
+// let result = `Salom mening ismim ${ism} men ${ish} yoshim ${age} da !`
+// console.log(result)
+
+console.log('2 dekabr oxirgi xissa !')
