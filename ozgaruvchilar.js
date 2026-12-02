@@ -640,7 +640,7 @@
 // console.log(5 ** 5)
 // console.log('1 dekabr oxirgi xissalar')
 
-console.log('2 dekabr birinchi xissa')
+// console.log('2 dekabr birinchi xissa')
 
 
 // let parol = '12345678';
@@ -663,12 +663,19 @@ console.log('2 dekabr birinchi xissa')
 //     console.log(doslar[i])
 // }
 
-function evenOrOddDec (number) {
-    if (number % 2 == 0 ) {
-        console.log(`${number} is even`)
-    } else {
-        console.log(`${number} is odd`)
-    }
-}
+// function evenOrOddDec (number) {
+//     if (number % 2 == 0 ) {
+//         console.log(`${number} is even`)
+//     } else {
+//         console.log(`${number} is odd`)
+//     }
+// }
 
-evenOrOddDec(5)
+// evenOrOddDec(5)
+
+let ism = 'Shanur';
+let ish = 'Fullstack dasdurchiman'
+let age = 16;
+
+let result = `Salom mening ismim ${ism} men ${ish} yoshim ${age} da !`
+console.log(result)
