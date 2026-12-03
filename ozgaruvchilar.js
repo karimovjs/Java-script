@@ -694,11 +694,17 @@ console.log('3 dekabr birinchi xissa !')
 // }
 // console.log('Zor')
 
-let ism = 'Shanur';
-let familiya = 'Karimov';
-let age = 16;
-let ish = 'Fullstack dasdurchiman'
+// let ism = 'Shanur';
+// let familiya = 'Karimov';
+// let age = 16;
+// let ish = 'Fullstack dasdurchiman'
 
 
-let result = `Salom mening ismim ${ism} familiyam ${familiya} men ${ish} yoshim ${age} da`
-console.log(result)
+// let result = `Salom mening ismim ${ism} familiyam ${familiya} men ${ish} yoshim ${age} da`
+// console.log(result)
+
+let ism = prompt('Izmingiz:')
+let har1 = ism.charAt().toUpperCase()
+let izi = ism.slice(1).toLowerCase()
+let result = har1 + izi
+alert(`Salom,${result}`)
