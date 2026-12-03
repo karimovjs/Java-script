@@ -703,8 +703,18 @@ console.log('3 dekabr birinchi xissa !')
 // let result = `Salom mening ismim ${ism} familiyam ${familiya} men ${ish} yoshim ${age} da`
 // console.log(result)
 
-let ism = prompt('Izmingiz:')
-let har1 = ism.charAt().toUpperCase()
-let izi = ism.slice(1).toLowerCase()
-let result = har1 + izi
-alert(`Salom,${result}`)
+// let ism = prompt('Izmingiz:')
+// let har1 = ism.charAt().toUpperCase()
+// let izi = ism.slice(1).toLowerCase()
+// let result = har1 + izi
+// alert(`Salom,${result}`)
+
+function evenOrOddDec (number) {
+    if (number % 2 == 0) {
+        console.log(`${number} is even`)
+    } else {
+        console.log(`${number} is odd`)
+    }
+}
+
+evenOrOddDec(10)
