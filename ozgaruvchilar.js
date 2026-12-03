@@ -683,3 +683,12 @@
 // console.log('2 dekabr oxirgi xissa !')
 
 console.log('3 dekabr birinchi xissa !')
+
+let parol = 'Sh@1226!'
+if (parol.length >= 12 && parol.includes('@')) {
+    console.log('Parol juda uzun !')
+} else if (parol.length >= 8 && parol.includes('@')) {
+    console.log('Parol Xawfsiz !')
+} else {
+    console.log('Parol yaroqsiz !')
+}
