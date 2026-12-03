@@ -709,12 +709,13 @@ console.log('3 dekabr birinchi xissa !')
 // let result = har1 + izi
 // alert(`Salom,${result}`)
 
-function evenOrOddDec (number) {
-    if (number % 2 == 0) {
-        console.log(`${number} is even`)
-    } else {
-        console.log(`${number} is odd`)
-    }
-}
+// function evenOrOddDec (number) {
+//     if (number % 2 == 0) {
+//         console.log(`${number} is even`)
+//     } else {
+//         console.log(`${number} is odd`)
+//     }
+// }
 
-evenOrOddDec(10)
+// evenOrOddDec(10)
+console.log('3 dekabr oxirgi xissa !')
