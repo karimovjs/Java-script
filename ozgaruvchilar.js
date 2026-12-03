@@ -680,4 +680,6 @@
 // let result = `Salom mening ismim ${ism} men ${ish} yoshim ${age} da !`
 // console.log(result)
 
-console.log('2 dekabr oxirgi xissa !')
+// console.log('2 dekabr oxirgi xissa !')
+
+console.log('3 dekabr birinchi xissa !')
