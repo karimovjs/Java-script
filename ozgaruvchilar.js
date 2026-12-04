@@ -738,8 +738,18 @@
 //     }
 // }
 
-let ism = prompt('Ismingiz:');
-let har1 = ism.charAt().toUpperCase();
-let izi = ism.slice(1).toLowerCase();
-let result = har1 + izi;
-alert(`Salom,${result}`)
+// let ism = prompt('Ismingiz:');
+// let har1 = ism.charAt().toUpperCase();
+// let izi = ism.slice(1).toLowerCase();
+// let result = har1 + izi;
+// alert(`Salom,${result}`)
+
+let parol = 'sh@nur.2026!';
+
+if (parol.length >= 12 && parol.includes('!')) {
+    console.log('Parol juda uzun !')
+} else if (parol.length >= 8 && parol.includes('!')) {
+    console.log('Parol xawfsix !')
+} else {
+    console.log('Parol yaroqsiz !')
+}
