@@ -725,8 +725,12 @@ console.log('4 dekabr birinchi xissa !')
 let sonlar = [10, 20, 30, 100, 3, 11]
 
 for (let i = 0; i < sonlar.length; i++) {
+    if (sonlar[i] === 20) {
+        continue
+    }
     console.log('Sizning soniningiz: ', sonlar[i])
 
+    
 
     if (sonlar[i] === 100) {
         console.log('Siz ing yokary bali topladingiz !')
