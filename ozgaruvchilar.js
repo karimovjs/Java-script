@@ -722,8 +722,8 @@
 
 console.log('4 dekabr birinchi xissa !')
 
-// let sonlar = [10, 20, 30, 4, 3, 11]
+let sonlar = [10, 20, 30, 4, 3, 11]
 
-// for (let i = 0; i < sonlar.length; i++) {
-//     console.log('Sizning soniningiz: ', sonlar[i])
-// }
+for (let i = 0; i < sonlar.length; i++) {
+    console.log('Sizning soniningiz: ', sonlar[i])
+}
