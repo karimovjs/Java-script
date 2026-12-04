@@ -682,7 +682,7 @@
 
 // console.log('2 dekabr oxirgi xissa !')
 
-console.log('3 dekabr birinchi xissa !')
+// console.log('3 dekabr birinchi xissa !')
 
 // let parol = 'Sh@1226!'
 // if (parol.length >= 12 && parol.includes('@')) {
@@ -718,4 +718,12 @@ console.log('3 dekabr birinchi xissa !')
 // }
 
 // evenOrOddDec(10)
-console.log('3 dekabr oxirgi xissa !')
+// console.log('3 dekabr oxirgi xissa !')
+
+console.log('4 dekabr birinchi xissa !')
+
+// let sonlar = [10, 20, 30, 4, 3, 11]
+
+// for (let i = 0; i < sonlar.length; i++) {
+//     console.log('Sizning soniningiz: ', sonlar[i])
+// }
