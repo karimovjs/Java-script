@@ -744,12 +744,14 @@
 // let result = har1 + izi;
 // alert(`Salom,${result}`)
 
-let parol = 'sh@nur.2026!';
+// let parol = 'sh@nur.2026!';
 
-if (parol.length >= 12 && parol.includes('!')) {
-    console.log('Parol juda uzun !')
-} else if (parol.length >= 8 && parol.includes('!')) {
-    console.log('Parol xawfsix !')
-} else {
-    console.log('Parol yaroqsiz !')
-}
+// if (parol.length >= 12 && parol.includes('!')) {
+//     console.log('Parol juda uzun !')
+// } else if (parol.length >= 8 && parol.includes('!')) {
+//     console.log('Parol xawfsix !')
+// } else {
+//     console.log('Parol yaroqsiz !')
+// }
+
+console.log('4 dekabr oxirgi xissa !')
