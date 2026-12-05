@@ -754,4 +754,6 @@
 //     console.log('Parol yaroqsiz !')
 // }
 
-console.log('4 dekabr oxirgi xissa !')
+// console.log('4 dekabr oxirgi xissa !')
+
+console.log('5 dekabr 1 nchi xissa !')
