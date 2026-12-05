@@ -760,8 +760,8 @@
 
 let sonlar = [10, 20, 30, 40, 50, 100, 60, 70,]
 for (let i = 0; i < sonlar.length; i++) {
-    // if (sonlar[i] === 20) {
-    //     continue
-    // }
+    if (sonlar[i] === 20) {
+        continue
+    }
     console.log('Sizning balingiz', sonlar[i])
 }
