@@ -758,13 +758,22 @@
 
 // console.log('5 dekabr 1 nchi xissa !')
 
-let sonlar = [10, 20, 30, 40, 50, 100, 60, 70,]
-for (let i = 0; i < sonlar.length; i++) {
-    if (sonlar[i] === 20) {
-        continue
-    }
-    console.log('Sizning balingiz', sonlar[i])
-    if (sonlar[i] === 100) {
-        break
-    }
+// let sonlar = [10, 20, 30, 40, 50, 100, 60, 70,]
+// for (let i = 0; i < sonlar.length; i++) {
+//     if (sonlar[i] === 20) {
+//         continue
+//     }
+//     console.log('Sizning balingiz', sonlar[i])
+//     if (sonlar[i] === 100) {
+//         break
+//     }
+// }
+
+let parol = 'sh@nur6!';
+if (parol.length >= 12 && parol.includes('s')) {
+    console.log('Parol uzun !');
+} else if (parol.length >= 8 && parol.includes('@')) {
+    console.log('Parol xawfsiz !')
+} else {
+    console.log('Parol yaroqsiz !')
 }
