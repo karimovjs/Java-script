@@ -783,4 +783,5 @@
 // let izi = ism.slice(1).toLowerCase();
 // let result = har1 + izi;
 // alert(`Salom,${result}`)
-console.log('5 dekabr oxirgi xissa !')
+// console.log('5 dekabr oxirgi xissa !')
+console.log('6 dekabr 2 nchi xissa !')
