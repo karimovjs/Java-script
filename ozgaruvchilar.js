@@ -778,8 +778,9 @@
 //     console.log('Parol yaroqsiz !')
 // }
 
-let ism = prompt('Izmingiz:');
-let har1 = ism.charAt().toUpperCase();
-let izi = ism.slice(1).toLowerCase();
-let result = har1 + izi;
-alert(`Salom,${result}`)
+// let ism = prompt('Izmingiz:');
+// let har1 = ism.charAt().toUpperCase();
+// let izi = ism.slice(1).toLowerCase();
+// let result = har1 + izi;
+// alert(`Salom,${result}`)
+console.log('5 dekabr oxirgi xissa !')
