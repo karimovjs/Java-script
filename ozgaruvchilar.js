@@ -769,11 +769,17 @@
 //     }
 // }
 
-let parol = 'sh@nur6!';
-if (parol.length >= 12 && parol.includes('s')) {
-    console.log('Parol uzun !');
-} else if (parol.length >= 8 && parol.includes('@')) {
-    console.log('Parol xawfsiz !')
-} else {
-    console.log('Parol yaroqsiz !')
-}
+// let parol = 'sh@nur6!';
+// if (parol.length >= 12 && parol.includes('s')) {
+//     console.log('Parol uzun !');
+// } else if (parol.length >= 8 && parol.includes('@')) {
+//     console.log('Parol xawfsiz !')
+// } else {
+//     console.log('Parol yaroqsiz !')
+// }
+
+let ism = prompt('Izmingiz:');
+let har1 = ism.charAt().toUpperCase();
+let izi = ism.slice(1).toLowerCase();
+let result = har1 + izi;
+alert(`Salom,${result}`)
