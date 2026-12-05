@@ -756,4 +756,12 @@
 
 // console.log('4 dekabr oxirgi xissa !')
 
-console.log('5 dekabr 1 nchi xissa !')
+// console.log('5 dekabr 1 nchi xissa !')
+
+let sonlar = [10, 20, 30, 40, 50, 100, 60, 70,]
+for (let i = 0; i < sonlar.length; i++) {
+    // if (sonlar[i] === 20) {
+    //     continue
+    // }
+    console.log('Sizning balingiz', sonlar[i])
+}
