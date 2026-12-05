@@ -764,4 +764,7 @@ for (let i = 0; i < sonlar.length; i++) {
         continue
     }
     console.log('Sizning balingiz', sonlar[i])
+    if (sonlar[i] === 100) {
+        break
+    }
 }
