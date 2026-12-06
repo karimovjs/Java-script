@@ -786,22 +786,34 @@
 // console.log('5 dekabr oxirgi xissa !')
 // console.log('6 dekabr 2 nchi xissa !')
 
-const baho = 'K'
+// const baho = 'K'
 
-switch (baho) {
-    case 'A':
-        console.log('Sizning balingiz A')
-        break
-    case 'B':
-        console.log('Sizning balingiz B')
-        break
-    case 'S': 
-        console.log('Sizning balingiz S')
-        break
-    case 'D':
-        console.log('Sizning balingiz D')    
-        break
-    default:
-        console.log('Balingiz chiqmadi !')
-        break
+// switch (baho) {
+//     case 'A':
+//         console.log('Sizning balingiz A')
+//         break
+//     case 'B':
+//         console.log('Sizning balingiz B')
+//         break
+//     case 'S': 
+//         console.log('Sizning balingiz S')
+//         break
+//     case 'D':
+//         console.log('Sizning balingiz D')    
+//         break
+//     default:
+//         console.log('Balingiz chiqmadi !')
+//         break
+// }
+
+let age = 16;
+if (true) {
+    let age = 17;
+    console.log('Sizning soningiz Scope ichida:', age)
+
+    if (true) {
+        console.log(age)
+    }
 }
+
+console.log('Sizning soningiz Scope tashqarisida:', age)
