@@ -819,10 +819,13 @@
 // console.log('Sizning soningiz Scope tashqarisida:', age)
 
 let ism = prompt('Ism kiriting:')
+let har1 = ism.charAt().toUpperCase();
+let izi = ism.slice(1).toLowerCase();
+let result = har1 + izi
 
 let ismlar = ['Shanur', 'Arslan', 'Dessan'];
-if (ismlar.includes(ism)) {
-    alert(`Ha ${ism} bor`)
+if (ismlar.includes(result)) {
+    alert(`Ha ${result} bor`)
 } else {
-    alert(`Afsuski ${ism} yoq`)
+    alert(`Afsuski ${result} yoq`)
 }
