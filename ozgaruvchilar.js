@@ -806,14 +806,23 @@
 //         break
 // }
 
-let age = 16;
-if (true) {
-    let age = 17;
-    console.log('Sizning soningiz Scope ichida:', age)
+// let age = 16;
+// if (true) {
+//     let age = 17;
+//     console.log('Sizning soningiz Scope ichida:', age)
 
-    if (true) {
-        console.log(age)
-    }
+//     if (true) {
+//         console.log(age)
+//     }
+// }
+
+// console.log('Sizning soningiz Scope tashqarisida:', age)
+
+let ism = prompt('Ism kiriting:')
+
+let ismlar = ['Shanur', 'Arslan', 'Dessan'];
+if (ismlar.includes(ism)) {
+    alert(`Ha ${ism} bor`)
+} else {
+    alert(`Afsuski ${ism} yoq`)
 }
-
-console.log('Sizning soningiz Scope tashqarisida:', age)
