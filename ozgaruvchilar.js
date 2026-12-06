@@ -818,14 +818,16 @@
 
 // console.log('Sizning soningiz Scope tashqarisida:', age)
 
-let ism = prompt('Ism kiriting:')
-let har1 = ism.charAt().toUpperCase();
-let izi = ism.slice(1).toLowerCase();
-let result = har1 + izi
+// let ism = prompt('Ism kiriting:')
+// let har1 = ism.charAt().toUpperCase();
+// let izi = ism.slice(1).toLowerCase();
+// let result = har1 + izi
 
-let ismlar = ['Shanur', 'Arslan', 'Dessan'];
-if (ismlar.includes(result)) {
-    alert(`Ha ${result} bor`)
-} else {
-    alert(`Afsuski ${result} yoq`)
-}
+// let ismlar = ['Shanur', 'Arslan', 'Dessan'];
+// if (ismlar.includes(result)) {
+//     alert(`Ha ${result} bor`)
+// } else {
+//     alert(`Afsuski ${result} yoq`)
+// }
+
+console.log('6 dekabr oxirgi xissa')
