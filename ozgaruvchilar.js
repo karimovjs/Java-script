@@ -784,4 +784,24 @@
 // let result = har1 + izi;
 // alert(`Salom,${result}`)
 // console.log('5 dekabr oxirgi xissa !')
-console.log('6 dekabr 2 nchi xissa !')
+// console.log('6 dekabr 2 nchi xissa !')
+
+const baho = 'K'
+
+switch (baho) {
+    case 'A':
+        console.log('Sizning balingiz A')
+        break
+    case 'B':
+        console.log('Sizning balingiz B')
+        break
+    case 'S': 
+        console.log('Sizning balingiz S')
+        break
+    case 'D':
+        console.log('Sizning balingiz D')    
+        break
+    default:
+        console.log('Balingiz chiqmadi !')
+        break
+}
