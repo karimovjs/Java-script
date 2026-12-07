@@ -831,4 +831,4 @@
 // }
 
 // console.log('7 dekabr birinchi xissa !')
-console.log('Salom')
+// console.log('Salom')
