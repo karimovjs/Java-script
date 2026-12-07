@@ -830,4 +830,4 @@
 //     alert(`Afsuski ${result} yoq`)
 // }
 
-console.log('7 dekabr birinchi xissa !')
+// console.log('7 dekabr birinchi xissa !')
