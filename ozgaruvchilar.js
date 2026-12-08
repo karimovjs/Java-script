@@ -849,17 +849,17 @@
 //     alert(`Afsuski ${result} yoq`)
 // }
 
-let age = 'B';
-switch (age) {
-    case 'A':
-    console.log('Sizning balingiz "A" !')
-    break
-    case 'B':
-        console.log('Sizning balingiz "B" !')
-        break
-    case 'S':
-        console.log('Sizning balingiz "S" !')
-        break
-    default:
-        console.log('Sizning balingiz chiqmadi !')
-}
+// let age = 'B';
+// switch (age) {
+//     case 'A':
+//     console.log('Sizning balingiz "A" !')
+//     break
+//     case 'B':
+//         console.log('Sizning balingiz "B" !')
+//         break
+//     case 'S':
+//         console.log('Sizning balingiz "S" !')
+//         break
+//     default:
+//         console.log('Sizning balingiz chiqmadi !')
+// }
