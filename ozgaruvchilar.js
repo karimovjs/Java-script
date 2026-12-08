@@ -834,4 +834,17 @@
 // console.log('Salom')
 // console.log(5 ** 5)
 // console.log('7 dekabr oxirgi xissa !')
-console.log('8 dekabr 1 nchi xissa !')
+// console.log('8 dekabr 1 nchi xissa !')
+
+const ism = prompt('Ism kiriting:')
+
+const ismlar = ['Shanur', 'Dessan', 'Arslan']
+
+let harf = ism.charAt().toUpperCase()
+let izi = ism.slice(1).toLowerCase();
+let result = harf + izi;
+if (ismlar.includes(result)) {
+   alert(`Ha ${result} bor`)
+} else {
+    alert(`Afsuski ${result} yoq`)
+}
