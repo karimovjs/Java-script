@@ -863,3 +863,5 @@
 //     default:
 //         console.log('Sizning balingiz chiqmadi !')
 // }
+
+console.log(5 ** 5)
