@@ -865,3 +865,4 @@
 // }
 
 // console.log('8 dekabr oxirgi xissa !')
+console.log('9 dekabr birinchi xissa !')
