@@ -864,4 +864,4 @@
 //         console.log('Sizning balingiz chiqmadi !')
 // }
 
-console.log('8 dekabr oxirgi xissa !')
+// console.log('8 dekabr oxirgi xissa !')
