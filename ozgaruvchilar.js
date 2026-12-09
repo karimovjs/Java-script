@@ -879,4 +879,4 @@
 //         console.log('Baxoingiz chiqmadi !')
 //         break
 // }
-console.log(5 ** 5)
+// console.log(5 ** 5)
