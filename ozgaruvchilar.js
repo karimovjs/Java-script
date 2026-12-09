@@ -867,15 +867,15 @@
 // console.log('8 dekabr oxirgi xissa !')
 // console.log('9 dekabr birinchi xissa !')
 
-let baho = 'A';
-switch (baho) {
-    case 'B': 
-        console.log('Sizning balingiz "B" !')
-        break
-    case 'A':
-        console.log('Sizning balingiz "A" !')
-    break
-    default:
-        console.log('Baxoingiz chiqmadi !')
-        break
-}
+// let baho = 'A';
+// switch (baho) {
+//     case 'B': 
+//         console.log('Sizning balingiz "B" !')
+//         break
+//     case 'A':
+//         console.log('Sizning balingiz "A" !')
+//     break
+//     default:
+//         console.log('Baxoingiz chiqmadi !')
+//         break
+// }
