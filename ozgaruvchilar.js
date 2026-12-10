@@ -880,4 +880,6 @@
 //         break
 // }
 // console.log(5 ** 5)
-console.log('9 dekabr oxirgi xissa !')
+// console.log('9 dekabr oxirgi xissa !')
+
+console.log('10 dekabr birinchi xissa !') 
