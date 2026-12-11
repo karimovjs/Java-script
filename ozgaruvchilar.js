@@ -887,7 +887,9 @@
 
 // Function 
 function box() {
-    console.log('Salom Function Decloration')
+    console.log('Salom, Function Decloration')
 }
 box()
-
+const age = function() {
+    console.log('Salom, Function Expression')
+}
