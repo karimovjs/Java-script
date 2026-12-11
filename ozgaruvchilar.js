@@ -903,4 +903,10 @@ let ism = prompt('Ismingiz:')
 let har1 = ism.charAt().toUpperCase();
 let izi = ism.slice(1).toLowerCase();
 let result = har1 + izi;
-alert(`Salom, ${result}`)
+
+let ismlar = ['Shanur', 'Dessan'];
+if (ismlar.includes(result)) {
+    alert(`Ha ${result} bor !`)
+} else {
+    alert(`Yoq ${result} yoq !`)
+}
