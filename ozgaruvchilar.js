@@ -886,15 +886,21 @@
 // console.log('11 dekabr birinchi xissa !')
 
 // Function 
-function box() {
-    console.log('Salom, Function Decloration')
-}
-box()
-const age = function() {
-    console.log('Salom, Function Expression')
-}
-age()
-const agee = () => {
-    console.log('Salom, Arrow Function')
-}
-agee()
+// function box() {
+//     console.log('Salom, Function Decloration')
+// }
+// box()
+// const age = function() {
+//     console.log('Salom, Function Expression')
+// }
+// age()
+// const agee = () => {
+//     console.log('Salom, Arrow Function')
+// }
+// agee()
+
+let ism = prompt('Ismingiz:')
+let har1 = ism.charAt().toUpperCase();
+let izi = ism.slice(1).toLowerCase();
+let result = har1 + izi;
+alert(`Salom, ${result}`)
