@@ -883,4 +883,11 @@
 // console.log('9 dekabr oxirgi xissa !')
 
 // console.log('10 dekabr birinchi xissa !') 
-console.log('11 dekabr birinchi xissa !')
+// console.log('11 dekabr birinchi xissa !')
+
+// Function 
+function box() {
+    console.log('Salom Function Decloration')
+}
+box()
+
