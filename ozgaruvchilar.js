@@ -893,3 +893,8 @@ box()
 const age = function() {
     console.log('Salom, Function Expression')
 }
+age()
+const agee = () => {
+    console.log('Salom, Arrow Function')
+}
+agee()
