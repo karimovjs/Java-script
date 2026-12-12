@@ -912,4 +912,7 @@
 // }
 
 // console.log('11 dekabr oxirgi xissa !')
-console.log('zor')
+// console.log('zor')
+
+
+
