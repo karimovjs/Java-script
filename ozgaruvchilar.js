@@ -911,4 +911,5 @@
 //     alert(`Yoq ${result} yoq !`)
 // }
 
-console.log('11 dekabr oxirgi xissa !')
+// console.log('11 dekabr oxirgi xissa !')
+
