@@ -935,4 +935,5 @@
 //         break
 // }
 
-console.log(5 ** 5)
+// console.log(5 ** 5)
+console.log('13 dekabr oxirgi xissa !')
