@@ -917,6 +917,8 @@
 
 // console.log('Zorr')
 
+const age = function(name) {
+    console.log(`Salom, ${name}`)
+}
 
-
-a
+age('Shanur')
