@@ -917,8 +917,8 @@
 
 // console.log('Zorr')
 
-const age = function(name) {
-    console.log(`Salom, ${name}`)
+const age = function(name, day) {
+    console.log(`Salom, ${day}  ${name}`)
 }
 
-age('Shanur')
+age('Shanur', "salom")
