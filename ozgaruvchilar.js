@@ -924,3 +924,14 @@
 // age('Shanur', "salom")
 // age('Shanur', "salom")
 
+const ism = 'B'
+
+switch(ism) {
+    case 'A':
+        console.log('Balongiz A')
+        break
+    default:
+
+        console.log('Balingiz 0')
+        break
+}
