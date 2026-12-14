@@ -938,4 +938,23 @@
 // console.log(5 ** 5)
 // console.log('13 dekabr oxirgi xissa !')
 
-console.log('14 dekabr birinchi xissa !')
+// console.log('14 dekabr birinchi xissa !')
+
+
+const ball = 'A'
+
+switch(ball) {
+    case 'A':
+        console.log('Balingiz A')
+        break
+    case 'B':
+        console.log('Balingiz B')
+        break
+    case 'C':
+        console.log('Balingiz C')
+        break
+    default:
+        console.log('Balingiz 0')
+        break
+}
+
