@@ -965,3 +965,12 @@
 // let result = harf + izi;
 // alert(`Salom, ${result}`)
 
+let parol = 'Sh@nur.2026!'
+
+if(parol.length >= 12 && parol.includes('@')) {
+    console.log("Parol juda uzun !")
+}else if (parol.length >= 8) {
+    console.log('Parol xawfsiz !')
+} else {
+    console.log('Parol yaroqsiz !')
+}
