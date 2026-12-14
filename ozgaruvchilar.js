@@ -958,9 +958,10 @@
 //         break
 // }
 
-let ism = prompt('Ismingiz:')
+// let ism = prompt('Ismingiz:')
 
-let harf = ism.charAt().toUpperCase();
-let izi = ism.slice(1).toLowerCase();
-let result = harf + izi;
-alert(`Salom, ${result}`)
+// let harf = ism.charAt().toUpperCase();
+// let izi = ism.slice(1).toLowerCase();
+// let result = harf + izi;
+// alert(`Salom, ${result}`)
+
