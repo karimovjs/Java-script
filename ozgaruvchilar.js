@@ -965,12 +965,13 @@
 // let result = harf + izi;
 // alert(`Salom, ${result}`)
 
-let parol = prompt('Parol kiriting')
+// let parol = prompt('Parol kiriting')
 
-if(parol.length >= 12 && parol.includes('@')) {
-    alert("Parol juda uzun !")
-}else if (parol.length >= 8) {
-    alert('Parol xawfsiz !')
-} else {
-    alert('Parol yaroqsiz !')
-}
+// if(parol.length >= 12 && parol.includes('@')) {
+//     alert("Parol juda uzun !")
+// }else if (parol.length >= 8) {
+//     alert('Parol xawfsiz !')
+// } else {
+//     alert('Parol yaroqsiz !')
+// }
+console.log('14 dekabr oxirgi xissa !')
