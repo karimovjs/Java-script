@@ -941,20 +941,26 @@
 // console.log('14 dekabr birinchi xissa !')
 
 
-const ball = 'A'
+// const ball = 'A'
 
-switch(ball) {
-    case 'A':
-        console.log('Balingiz A')
-        break
-    case 'B':
-        console.log('Balingiz B')
-        break
-    case 'C':
-        console.log('Balingiz C')
-        break
-    default:
-        console.log('Balingiz 0')
-        break
-}
+// switch(ball) {
+//     case 'A':
+//         console.log('Balingiz A')
+//         break
+//     case 'B':
+//         console.log('Balingiz B')
+//         break
+//     case 'C':
+//         console.log('Balingiz C')
+//         break
+//     default:
+//         console.log('Balingiz 0')
+//         break
+// }
 
+let ism = prompt('Ismingiz:')
+
+let harf = ism.charAt().toUpperCase();
+let izi = ism.slice(1).toLowerCase();
+let result = harf + izi;
+alert(`Salom, ${result}`)
