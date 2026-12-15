@@ -976,4 +976,6 @@
 // }
 // console.log('14 dekabr oxirgi xissa !')
 
-console.log('16 dekabr birinchi xissa !')
+// console.log('16 dekabr birinchi xissa !')
+
+
