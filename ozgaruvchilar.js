@@ -417,7 +417,7 @@
 
 // console.log(ism)
 
-// 
+
 
 // let yosh = 15;
 // yosh = yosh + 1;
@@ -446,7 +446,7 @@
 
 // console.log(10 ** 10)
 
-//console.log('Bugun yangi hissa');
+// console.log('Bugun yangi hissa');
 
 // let ff = 'karimov@gmail.com'
 // let result = ff.includes('i')
@@ -974,4 +974,6 @@
 // } else {
 //     alert('Parol yaroqsiz !')
 // }
-console.log('14 dekabr oxirgi xissa !')
+// console.log('14 dekabr oxirgi xissa !')
+
+console.log('16 dekabr birinchi xissa !')
