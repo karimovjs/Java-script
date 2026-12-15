@@ -978,3 +978,4 @@
 
 // console.log('15 dekabr birinchi xissa !')
 
+console.log('15 dekabr birinchi xissa !')
