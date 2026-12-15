@@ -979,3 +979,4 @@
 // console.log('16 dekabr birinchi xissa !')
 
 
+console.log('Salom')
