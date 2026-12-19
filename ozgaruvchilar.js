@@ -983,8 +983,4 @@
 
 // console.log('17 dekabr oxirgi xissa !')
 // console.log('19 dekabr birinchi xissa !')
-
-
-
-
-
+console.log('19 dekabr oxirgi xissa !')
