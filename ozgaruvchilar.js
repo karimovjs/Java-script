@@ -989,8 +989,8 @@
 // console.log('22 dekabr oxirgi xissa !')
 // console.log('23 dekabr birinchi xissa !')
 
-const cl = function() {
-    return 10 * 10
-}
-const cll = cl()
-console.log(cll)
+// const cl = function() {
+//     return 10 * 10
+// }
+// const cll = cl()
+// console.log(cll)
