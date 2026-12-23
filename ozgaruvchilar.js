@@ -994,3 +994,5 @@
 // }
 // const cll = cl()
 // console.log(cll)
+
+console.log('13 dekabr oxirgi xissa !')
