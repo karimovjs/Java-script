@@ -997,4 +997,10 @@
 
 // console.log('13 dekabr oxirgi xissa !')
 
-console.log('24 dekabr birinchi xissa !')
+// console.log('24 dekabr birinchi xissa !')
+
+const all = function() {
+    return 10 ** 10
+}
+const alll = all()
+console.log(alll)
