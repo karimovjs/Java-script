@@ -1033,15 +1033,16 @@
 //         console.log('Siz otaolmadingiz !')
 // }
 
-let ism = prompt('Ism kiriting:')
+// let ism = prompt('Ism kiriting:')
 
-let har1 = ism.charAt().toUpperCase();
-let izi = ism.slice(1).toLowerCase();
-let result = har1 + izi
+// let har1 = ism.charAt().toUpperCase();
+// let izi = ism.slice(1).toLowerCase();
+// let result = har1 + izi
 
-let ismlar = ["Shanur", 'Dessan']
-if (ismlar.includes(result)) {
-    console.log(`Ha ${result} bor`)
-} else {
-    console.log(`Afsuski ${result} yoq`)
-}
+// let ismlar = ["Shanur", 'Dessan']
+// if (ismlar.includes(result)) {
+//     console.log(`Ha ${result} bor`)
+// } else {
+//     console.log(`Afsuski ${result} yoq`)
+// }
+console.log('24 dekabr oxirgi xissa !')
