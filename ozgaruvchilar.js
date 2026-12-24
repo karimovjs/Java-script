@@ -1023,12 +1023,25 @@
 //     console.log('Parol yaroqsiz !')
 // }
 
-let ball = 123;
+// let ball = 123;
 
-switch(ball) {
-    case 12:
-        console.log('siz otdingiz !')
-        break
-    default:
-        console.log('Siz otaolmadingiz !')
+// switch(ball) {
+//     case 12:
+//         console.log('siz otdingiz !')
+//         break
+//     default:
+//         console.log('Siz otaolmadingiz !')
+// }
+
+let ism = prompt('Ism kiriting:')
+
+let har1 = ism.charAt().toUpperCase();
+let izi = ism.slice(1).toLowerCase();
+let result = har1 + izi
+
+let ismlar = ["Shanur", 'Dessan']
+if (ismlar.includes(result)) {
+    console.log(`Ha ${result} bor`)
+} else {
+    console.log(`Afsuski ${result} yoq`)
 }
