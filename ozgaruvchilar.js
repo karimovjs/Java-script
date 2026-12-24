@@ -995,4 +995,6 @@
 // const cll = cl()
 // console.log(cll)
 
-console.log('13 dekabr oxirgi xissa !')
+// console.log('13 dekabr oxirgi xissa !')
+
+console.log('24 dekabr birinchi xissa !')
