@@ -1005,10 +1005,20 @@
 // const alll = all()
 // console.log(alll)
 
-function calcAge(ism, age2) {
-    const age = 2026 - age2
-    console.log(`Salom men ${age} yoshdaman.Ismim ${ism}` )
-    return age
-}
-const age = calcAge('Shanur', 2009)
+// function calcAge(ism, age2) {
+//     const age = 2026 - age2
+//     console.log(`Salom men ${age} yoshdaman.Ismim ${ism}` )
+//     return age
+// }
+// const age = calcAge('Shanur', 2009)
 
+
+let parol = 'Sh@nur.2026'
+
+if (parol.length >= 12 && parol.includes('@')) {
+    console.log('Parol juda uzun !')
+} else if (parol.length >= 8 && parol.includes('@')) {
+    console.log('Parol xavfsiz !')
+} else {
+    console.log('Parol yaroqsiz !')
+}
