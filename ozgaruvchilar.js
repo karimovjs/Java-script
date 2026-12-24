@@ -1013,12 +1013,22 @@
 // const age = calcAge('Shanur', 2009)
 
 
-let parol = 'Sh@nur.2026'
+// let parol = 'Sh@nur.2026'
 
-if (parol.length >= 12 && parol.includes('@')) {
-    console.log('Parol juda uzun !')
-} else if (parol.length >= 8 && parol.includes('@')) {
-    console.log('Parol xavfsiz !')
-} else {
-    console.log('Parol yaroqsiz !')
+// if (parol.length >= 12 && parol.includes('@')) {
+//     console.log('Parol juda uzun !')
+// } else if (parol.length >= 8 && parol.includes('@')) {
+//     console.log('Parol xavfsiz !')
+// } else {
+//     console.log('Parol yaroqsiz !')
+// }
+
+let ball = 123;
+
+switch(ball) {
+    case 12:
+        console.log('siz otdingiz !')
+        break
+    default:
+        console.log('Siz otaolmadingiz !')
 }
