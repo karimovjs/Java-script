@@ -999,8 +999,16 @@
 
 // console.log('24 dekabr birinchi xissa !')
 
-const all = function() {
-    return 10 ** 10
+// const all = function() {
+//     return 10 ** 10
+// }
+// const alll = all()
+// console.log(alll)
+
+function calcAge(ism, age2) {
+    const age = 2026 - age2
+    console.log(`Salom men ${age} yoshdaman.Ismim ${ism}` )
+    return age
 }
-const alll = all()
-console.log(alll)
+const age = calcAge('Shanur', 2009)
+
