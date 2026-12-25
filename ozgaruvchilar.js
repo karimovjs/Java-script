@@ -1049,10 +1049,21 @@
 
 // console.log('25 dekabr birinchi xissa !')
 
-function cl(ism, age) {
-    const age2 = 2026 - age
-    console.log(`${ism} ${age2}`)
-    return age
-}
+// function cl(ism, age) {
+//     const age2 = 2026 - age
+//     console.log(`${ism} ${age2}`)
+//     return age
+// }
 
-const age2 = cl('Shanur', 2009)
+// const age2 = cl('Shanur', 2009)
+
+let bal = 15;
+
+switch(bal) {
+    case 15:
+        console.log('Siz testdan otdingiz !')
+        break 
+    default:
+        console.log('Siz otaolmadingiz !')
+        break
+}
