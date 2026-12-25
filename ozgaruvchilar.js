@@ -1057,13 +1057,28 @@
 
 // const age2 = cl('Shanur', 2009)
 
-let bal = 15;
+// let bal = 15;
 
-switch(bal) {
-    case 15:
-        console.log('Siz testdan otdingiz !')
-        break 
-    default:
-        console.log('Siz otaolmadingiz !')
-        break
+// switch(bal) {
+//     case 15:
+//         console.log('Siz testdan otdingiz !')
+//         break 
+//     default:
+//         console.log('Siz otaolmadingiz !')
+//         break
+// }
+
+
+let ism = prompt('Ism kiriting:')
+
+let har1 = ism.charAt().toUpperCase();
+let izi = ism.slice(1).toLowerCase();
+
+let result = har1 + izi;
+
+let ismlar = ['Dessan', 'Shanur', 'Jeyhun']
+if (ismlar.includes(result)) {
+    alert(`Ha ${result} royhatdan otgan !`)
+} else {
+    alert(`Yoq ${result} royhatdan otmagan !`)
 }
