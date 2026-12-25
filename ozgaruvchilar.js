@@ -1045,4 +1045,6 @@
 // } else {
 //     console.log(`Afsuski ${result} yoq`)
 // }
-console.log('24 dekabr oxirgi xissa !')
+// console.log('24 dekabr oxirgi xissa !')
+
+console.log('25 dekabr birinchi xissa !')
