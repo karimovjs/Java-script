@@ -1047,4 +1047,12 @@
 // }
 // console.log('24 dekabr oxirgi xissa !')
 
-console.log('25 dekabr birinchi xissa !')
+// console.log('25 dekabr birinchi xissa !')
+
+function cl(ism, age) {
+    const age2 = 2026 - age
+    console.log(`${ism} ${age2}`)
+    return age
+}
+
+const age2 = cl('Shanur', 2009)
