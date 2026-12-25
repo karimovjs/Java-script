@@ -1082,4 +1082,4 @@
 // } else {
     // alert(`Yoq ${result} royhatdan otmagan !`)
 // }
-
+console.log('25 dekabr oxirgi xissa !')
