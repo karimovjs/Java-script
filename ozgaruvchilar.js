@@ -1069,16 +1069,17 @@
 // }
 
 
-let ism = prompt('Ism kiriting:')
+// let ism = prompt('Ism kiriting:')
+// 
+// let har1 = ism.charAt().toUpperCase();
+// let izi = ism.slice(1).toLowerCase();
+// 
+// let result = har1 + izi;
+// 
+// let ismlar = ['Dessan', 'Shanur', 'Jeyhun']
+// if (ismlar.includes(result)) {
+    // alert(`Ha ${result} royhatdan otgan !`)
+// } else {
+    // alert(`Yoq ${result} royhatdan otmagan !`)
+// }
 
-let har1 = ism.charAt().toUpperCase();
-let izi = ism.slice(1).toLowerCase();
-
-let result = har1 + izi;
-
-let ismlar = ['Dessan', 'Shanur', 'Jeyhun']
-if (ismlar.includes(result)) {
-    alert(`Ha ${result} royhatdan otgan !`)
-} else {
-    alert(`Yoq ${result} royhatdan otmagan !`)
-}
