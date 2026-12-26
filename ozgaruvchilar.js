@@ -1083,14 +1083,14 @@
     // alert(`Yoq ${result} royhatdan otmagan !`)
 // }
 // console.log('25 dekabr oxirgi xissa !')
-console.log('26 dekabr birinchi xissa !')
+// console.log('26 dekabr birinchi xissa !')
 
-const ismlar = ['shanur', 'dessan', 'yhlas', 'arslan']
-const NewIsmlar = []
+// const ismlar = ['shanur', 'dessan', 'yhlas', 'arslan']
+// const NewIsmlar = []
 
-ismlar.forEach(function (ism) {
-    const NewIsm = ism.charAt().toUpperCase() + ism.slice(1).toLowerCase() + 'bek';
-    NewIsmlar.push(NewIsm)
-}) 
+// ismlar.forEach(function (ism) {
+//     const NewIsm = ism.charAt().toUpperCase() + ism.slice(1).toLowerCase() + 'bek';
+//     NewIsmlar.push(NewIsm)
+// }) 
 
-console.log(NewIsmlar)
+// console.log(NewIsmlar)
