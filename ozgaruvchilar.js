@@ -1083,3 +1083,4 @@
     // alert(`Yoq ${result} royhatdan otmagan !`)
 // }
 // console.log('25 dekabr oxirgi xissa !')
+console.log('26 dekabr birinchi xissa !')
