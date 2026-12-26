@@ -1094,3 +1094,6 @@
 // }) 
 
 // console.log(NewIsmlar)
+
+let ism = '26 dekabr uchunchi xissa !'
+console.log(ism)
