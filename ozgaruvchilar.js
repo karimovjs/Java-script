@@ -1095,5 +1095,5 @@
 
 // console.log(NewIsmlar)
 
-let ism = '26 dekabr uchunchi xissa !'
+let ism = '26 dekabr tortinchi xissa !'
 console.log(ism)
