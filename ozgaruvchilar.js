@@ -1115,11 +1115,11 @@
 
 // method qoshilgan Object
 
-let user = {
-    ism: 'Shanur',
-    age: 17,
-    logout: function () {
-        console.log('Siz web saytga kirdingiz !')
-    }
-}
-user.logout()
+// let user = {
+//     ism: 'Shanur',
+//     age: 17,
+//     logout: function () {
+//         console.log('Siz web saytga kirdingiz !')
+//     }
+// }
+// user.logout()
