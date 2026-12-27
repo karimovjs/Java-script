@@ -1108,5 +1108,7 @@ const molumot = {
     location: 'Taxiatosh',
     ofis: 'UzInfocom'
 }
-console.log(molumot)
+console.log(molumot.age)
+molumot.age = 18;
+console.log(molumot.age)
 console.log(molumot.ofis)
