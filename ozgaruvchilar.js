@@ -1108,5 +1108,5 @@ const molumot = {
     location: 'Taxiatosh',
     ofis: 'UzInfocom'
 }
-
 console.log(molumot)
+console.log(molumot.ofis)
