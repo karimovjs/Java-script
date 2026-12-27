@@ -1102,13 +1102,24 @@
 
 
 // Object
-const molumot = {
+// const molumot = {
+//     ism: 'Shanur',
+//     age: 17,
+//     location: 'Taxiatosh',
+//     ofis: 'UzInfocom'
+// }
+// console.log(molumot.age)
+// molumot.age = 18;
+// console.log(molumot.age)
+// console.log(molumot['ofis'])
+
+// method qoshilgan Object
+
+let user = {
     ism: 'Shanur',
     age: 17,
-    location: 'Taxiatosh',
-    ofis: 'UzInfocom'
+    logout: function () {
+        console.log('Siz web saytga kirdingiz !')
+    }
 }
-console.log(molumot.age)
-molumot.age = 18;
-console.log(molumot.age)
-console.log(molumot.ofis)
+user.logout()
