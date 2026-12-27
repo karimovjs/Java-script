@@ -1098,4 +1098,15 @@
 // let ism = '26 dekabr oxirgi xissa !'
 // console.log(ism)
 
-console.log('27 dekabr birinchi xissa')
+// console.log('27 dekabr birinchi xissa')
+
+
+// Object
+const molumot = {
+    ism: 'Shanur',
+    age: 17,
+    location: 'Taxiatosh',
+    ofis: 'UzInfocom'
+}
+
+console.log(molumot)
