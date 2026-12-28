@@ -1115,19 +1115,21 @@
 
 // method qoshilgan Object
 //this kalit sozi
-let user = {
-    ism: 'Shanur',
-    age: 17,
-    lang: ['UZ', 'ENG', 'RU'],
-    logout: function () {
-        console.log('Siz web saytga kirdingiz !')
-    },
-    langu: function() {
-        console.log(this)
-        console.log('I can speac:')
-        this.lang.forEach((lang) => {
-            console.log(lang)
-        })
-    }
-}
-user.langu()
+// let user = {
+//     ism: 'Shanur',
+//     age: 17,
+//     lang: ['UZ', 'ENG', 'RU'],
+//     logout: function () {
+//         console.log('Siz web saytga kirdingiz !')
+//     },
+//     langu: function() {
+//         console.log(this)
+//         console.log('I can speac:')
+//         this.lang.forEach((lang) => {
+//             console.log(lang)
+//         })
+//     }
+// }
+// user.langu()
+
+console.log('28 dekabr birinchi xissa !')
