@@ -1138,3 +1138,15 @@
 //     age: 17,
 // }
 // console.log(molumotlar.age)
+
+
+const ball = 189;
+
+switch(ball) {
+    case 25:
+        console.log('Siz testdan otdingiz !')
+        break
+    default:
+        console.log('Siz ota olmadingiz !')
+        break
+}
