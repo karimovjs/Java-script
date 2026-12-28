@@ -1150,3 +1150,4 @@
 //         console.log('Siz ota olmadingiz !')
 //         break
 // }
+console.log('28 dekabr oxirgi xissa !')
