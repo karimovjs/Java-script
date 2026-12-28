@@ -1132,4 +1132,9 @@
 // }
 // user.langu()
 
-console.log('28 dekabr birinchi xissa !')
+// console.log('28 dekabr birinchi xissa !')
+let molumotlar = {
+    ism: 'Shanur',
+    age: 17,
+}
+console.log(molumotlar.age)
