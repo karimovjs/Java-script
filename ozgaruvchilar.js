@@ -1151,3 +1151,5 @@
 //         break
 // }
 // console.log('28 dekabr oxirgi xissa !')
+let a = '29 dekabr birinchi xissa !'
+console.log(a)
