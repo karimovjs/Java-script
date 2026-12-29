@@ -1151,5 +1151,9 @@
 //         break
 // }
 // console.log('28 dekabr oxirgi xissa !')
-let a = '29 dekabr birinchi xissa !'
-console.log(a)
+// let a = '29 dekabr birinchi xissa !'
+// console.log(a)
+
+
+let area = 1;
+console.log(Math.trunc(area))
