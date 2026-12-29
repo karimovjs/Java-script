@@ -1159,3 +1159,4 @@
 // console.log(Math.trunc(area))
 
 let xissa = '29 dekabr oxirgi xissa !'
+console.log(xissa)
