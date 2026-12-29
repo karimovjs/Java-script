@@ -1158,3 +1158,4 @@
 // let area = 1;
 // console.log(Math.trunc(area))
 
+console.log('4 nchi xissa !')
