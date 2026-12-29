@@ -1154,6 +1154,7 @@
 // let a = '29 dekabr birinchi xissa !'
 // console.log(a)
 
+//Math object
+// let area = 1;
+// console.log(Math.trunc(area))
 
-let area = 1;
-console.log(Math.trunc(area))
