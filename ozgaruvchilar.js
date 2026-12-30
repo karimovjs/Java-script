@@ -1161,3 +1161,9 @@
 // let xissa = '30 dekabr birinchi xissa !'
 // console.log(xissa)
 
+function evenOrOddDec() {
+    return 10 * 10
+}
+
+let a = evenOrOddDec()
+console.log(a)
