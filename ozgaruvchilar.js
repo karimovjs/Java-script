@@ -1158,5 +1158,5 @@
 // let area = 1;
 // console.log(Math.trunc(area))
 
-let xissa = '29 dekabr oxirgi xissa !'
+let xissa = '30 dekabr birinchi xissa !'
 console.log(xissa)
