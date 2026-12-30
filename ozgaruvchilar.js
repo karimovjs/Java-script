@@ -1070,17 +1070,17 @@
 
 
 // let ism = prompt('Ism kiriting:')
-// 
+
 // let har1 = ism.charAt().toUpperCase();
 // let izi = ism.slice(1).toLowerCase();
-// 
+
 // let result = har1 + izi;
-// 
+
 // let ismlar = ['Dessan', 'Shanur', 'Jeyhun']
 // if (ismlar.includes(result)) {
-    // alert(`Ha ${result} royhatdan otgan !`)
+//     alert(`Ha ${result} royhatdan otgan !`)
 // } else {
-    // alert(`Yoq ${result} royhatdan otmagan !`)
+//     alert(`Yoq ${result} royhatdan otmagan !`)
 // }
 // console.log('25 dekabr oxirgi xissa !')
 // console.log('26 dekabr birinchi xissa !')
@@ -1114,7 +1114,7 @@
 // console.log(molumot['ofis'])
 
 // method qoshilgan Object
-//this kalit sozi
+// this kalit sozi
 // let user = {
 //     ism: 'Shanur',
 //     age: 17,
@@ -1154,7 +1154,7 @@
 // let a = '29 dekabr birinchi xissa !'
 // console.log(a)
 
-//Math object
+// Math object
 // let area = 1;
 // console.log(Math.trunc(area))
 
@@ -1167,3 +1167,8 @@
 
 // let a = evenOrOddDec()
 // console.log(a)
+
+function age() {
+    console.log('Salom')
+}
+age()
