@@ -1168,7 +1168,10 @@
 // let a = evenOrOddDec()
 // console.log(a)
 
-function age() {
-    console.log('Salom')
-}
-age()
+// function age() {
+//     console.log('Salom')
+// }
+// age()
+
+let oxirgi = '30 dekabr oxirgi xissa !'
+console.log(oxirgi)
