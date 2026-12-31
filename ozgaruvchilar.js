@@ -1173,5 +1173,5 @@
 // }
 // age()
 
-let oxirgi = '30 dekabr oxirgi xissa !'
-console.log(oxirgi)
+// let oxirgi = '30 dekabr oxirgi xissa !'
+// console.log(oxirgi)
