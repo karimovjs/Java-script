@@ -1175,3 +1175,5 @@
 
 // let oxirgi = '31 dekabr birinchi xissa !'
 // console.log(oxirgi)
+
+//2027 yil
