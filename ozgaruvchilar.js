@@ -1179,4 +1179,3 @@
 //2027 yil
 // let birinchi = '2 nchi yanvar birinchi xissa !'
 // console.log(birinchi)
-
